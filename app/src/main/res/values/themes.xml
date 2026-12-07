@@ -1,0 +1,8 @@
+<resources>
+    <style name="Base.Theme.Praktikum8"
+        parent="Theme.MaterialComponents.DayNight.NoActionBar">
+    </style>
+
+    <style name="Theme.Praktikum8"
+        parent="Base.Theme.Praktikum8" />
+</resources>
